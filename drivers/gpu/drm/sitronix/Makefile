@@ -4,3 +4,4 @@ obj-$(CONFIG_DRM_ST7571_SPI)		+= st7571-spi.o
 obj-$(CONFIG_DRM_ST7586)		+= st7586.o
 obj-$(CONFIG_DRM_ST7735R)		+= st7735r.o
 obj-$(CONFIG_DRM_ST7920)		+= st7920.o
+obj-$(CONFIG_DRM_ST7789V)		+= st7789v.o
